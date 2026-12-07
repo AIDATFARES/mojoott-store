@@ -1,0 +1,54 @@
+/* MojoOTT design tokens: light, clean business theme. Deep green main colour + amber accent, solid colours, soft 8-12px corners */
+:root {
+  --bg: #ffffff;
+  --bg-2: #f4f7f5;
+  --bg-3: #e9efec;
+  --panel: #ffffff;
+  --panel-2: #f4f7f5;
+  --surface: #ffffff;
+  --surface-2: #f4f7f5;
+  --border: rgba(20, 50, 40, 0.13);
+  --border-strong: rgba(20, 50, 40, 0.28);
+
+  --text: #14201c;
+  --text-2: #36453f;
+  --muted: #566660;
+
+  --c1: #0e7c66;        /* main green */
+  --c1-deep: #0a5c4c;
+  --c2: #f2a31b;        /* amber accent */
+  --c3: #0a5c4c;        /* eyebrow / accents text */
+  --c3-soft: #dff1ec;
+  --ink: #14201c;
+  --wa: #1fa855;
+  --wa-hover: #198f48;
+  --danger: #b3261e;
+  --warn: #8a5a00;
+
+  --grad: #0e7c66;
+  --grad-warm: #f2a31b;
+  --grad-text: linear-gradient(#0e7c66, #0e7c66);
+  --shadow: 0 10px 28px -16px rgba(20, 50, 40, 0.35);
+  --glow: 0 6px 16px -8px rgba(14, 124, 102, 0.55);
+  --lift: 0 14px 30px -18px rgba(20, 50, 40, 0.45);
+
+  --font-body: var(--font-body-face), system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --font-display: var(--font-head), var(--font-body);
+
+  --r-xs: 4px;
+  --r-sm: 6px;
+  --r: 10px;
+  --r-lg: 14px;
+  --r-pill: 999px;
+
+  --container: 1200px;
+  --gutter: 20px;
+  --header-h: 72px;
+
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --dur: 0.65s;
+  --dur-fast: 0.2s;
+
+  color-scheme: light;
+}
